@@ -15,7 +15,7 @@ authors = [
 dependencies = [
     "google-cloud-aiplatform[adk,agent-engines]>=1.93.0",
     "pydantic>=2.10.6",
-    "python-dotenv>=1.0.1",
+    "python-dotenv>=1.2.2",
     "google-genai>=1.16.1",
     "google-adk>=1.0.0",
     "arize-otel>=0.8.2 ; python_version >= '3.11' and python_version < '3.13'",
